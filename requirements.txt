@@ -1,0 +1,8 @@
+streamlit
+pandas
+vaderSentiment
+google-api-python-client
+streamlit-autorefresh
+wordcloud
+matplotlib
+XlsxWriter
